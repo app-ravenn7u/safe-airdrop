@@ -34,7 +34,7 @@
     "@safe-global/safe-apps-sdk": "^9.0.0",
     "@safe-global/safe-gateway-typescript-sdk": "^3.13.2",
     "@safe-global/safe-react-components": "2.0.5",
-    "@types/jest": "^29.5.12",
+    "@types/jest": "^30.0.0",
     "ace-builds": "^1.15.0",
     "bignumber.js": "^9.1.2",
     "ethers": "^5.7.2",
